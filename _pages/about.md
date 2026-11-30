@@ -99,7 +99,7 @@ My current research interests include *Wireless Sensing & AIoT*, *Mobile Intelli
 ## Recent News:
 
 <!-- 99 -->
-+ 💥💥💥**Jul. 2026: I've started as an Associate Professor at [Nankai University, College of Cryptology and Cyber Science](https://cyber.nankai.edu.cn/)!**
++ 💥💥💥**Jul. 2026: I've started as an Associate Professor at [Nankai University, College of Cryptology and Cyber Science](https://cc.nankai.edu.cn/2021/0323/c13620a606342/page.htm)!**
 <!-- 99 -->
 + 💥💥💥**Sep. 2025: We have released a practical Wi-Fi multi-person sensing dataset [NFS-Fi](https://github.com/DeepWiSe888/NFS-Fi).**
 <!-- 20 -->
